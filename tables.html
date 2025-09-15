@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>tables: </h3>
+    <p> Defines a table</p>
+    <h3>thead :</h3>
+    <p>Groups header rows</p>
+    <h3>tbody</h3>
+    <p>Groups body (main content)</p>
+    <h3>tfoot</h3>
+    <p>Groups footer rows</p>
+    <h3>th</h3>
+    <p>Table Header (bold + centered by default)</p>
+    <h3>tr</h3>
+    <p>table row</p>
+    <h3>td</h3>
+    <p>Table data</p>
+    <h3>example:</h3>
+    <table border="1" style="border-collapse: collapse; text-align: center;">
+        <thead>
+            <tbody>
+            <tr>
+                <th colspan="6">Time Table</th>
+            </tr>
+            <tr>
+                <td rowspan="6">hours</td>
+                <th>Mon</th>
+                <th>Tues</th>
+                <th>Wed</th>
+                <th>Thurs</th>
+                <th>Fri</th>
+            </tr>
+        </thead>
+        
+            <tr>
+                <!-- <td rowspan="6">hours</td> -->
+                <td>Science</td>
+                <td>Maths</td>
+                <td>Science</td>
+                <td>Maths</td>
+                <td>Arts</td>
+            </tr>
+            <tr>
+                <!-- <td>Period 2</td> -->
+                <td>Science</td>
+                <td>Maths</td>
+                <td>Science</td>
+                <td>Maths</td>
+                <td>Arts</td>
+            </tr>
+            <tr>
+                <td colspan="6"><strong>Lunch</strong></td>
+            </tr>
+            <tr>
+                <!-- <td>Period 3</td> -->
+                <td>Science</td>
+                <td>Maths</td>
+                <td>Science</td>
+                <td>Maths</td>
+                <td rowspan="2">Project</td>
+            </tr>
+            <tr>
+                <!-- <td>Period 4</td> -->
+                <td>Science</td>
+                <td>Maths</td>
+                <td>Science</td>
+                <td>Maths</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

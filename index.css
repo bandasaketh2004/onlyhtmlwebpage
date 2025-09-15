@@ -1,0 +1,35 @@
+.header{
+    background-color: orange;
+    display: flex;
+    
+    height: 100px;
+}
+.para{
+    text-decoration: none;
+    color: black;
+    margin: auto;
+
+    
+}
+.footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+.section {
+border: 1px solid black;
+margin-top: 5px;
+}
+.article {
+border: 1px solid black;
+margin-top: 5px;
+}
+.aside {
+border: 1px solid black;
+margin-top: 5px;
+}
+
+.mainsection{
+display: flex;
+
+}
